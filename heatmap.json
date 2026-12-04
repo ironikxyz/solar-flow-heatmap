@@ -21,14 +21,6 @@
       "peak": "14:45",
       "kind": "dip",
       "note": "Rest, or do light work"
-    },
-    {
-      "id": "peak-focus",
-      "name": "Peak Focus",
-      "start": "19:30",
-      "end": "20:30",
-      "kind": "peak",
-      "note": "Deep work"
     }
   ]
 }
