@@ -2,9 +2,8 @@
   "schema": 2,
   "date": "2026-12-03",
   "resolution_minutes": 60,
-  "generated_at": "2026-12-03T23:05:00+00:00",
-  "intensity": [0.05, 0.05, 0.05, 0.05, 0.05, 0.15, 0.4, 0.35, 0.3, 0.55,
-0.85, 0.8, 0.45, 0.3, 0.2, 0.5, 0.65, 0.75, 0.4, 0.2, 0.1, 0.08, 0.05, 0.05],
+  "generated_at": "2026-12-04T00:18:00+00:00",
+  "intensity": [0.05, 0.05, 0.05, 0.05, 0.05, 0.15, 0.4, 0.35, 0.3, 0.55, 0.85, 0.8, 0.45, 0.3, 0.2, 0.5, 0.65, 0.75, 0.4, 0.2, 0.1, 0.08, 0.05, 0.05],
   "hotspots": [
     {
       "id": "morning-light",
@@ -15,29 +14,21 @@
       "note": "Get outside within 30 min of waking"
     },
     {
-      "id": "peak-focus",
-      "name": "Peak Focus",
-      "start": "10:00",
-      "end": "11:30",
-      "peak": "10:40",
-      "kind": "peak"
-    },
-    {
       "id": "afternoon-dip",
       "name": "Afternoon Dip",
       "start": "14:30",
       "end": "15:30",
       "peak": "14:45",
       "kind": "dip",
-      "note": "A short walk, not a nap"
+      "note": "Rest, or do light work"
     },
     {
-      "id": "second-wind",
-      "name": "Second Wind",
-      "start": "16:00",
-      "end": "18:00",
-      "peak": "17:00",
-      "kind": "peak"
+      "id": "peak-focus",
+      "name": "Peak Focus",
+      "start": "18:45",
+      "end": "19:45",
+      "kind": "peak",
+      "note": "Deep work"
     }
   ]
 }
