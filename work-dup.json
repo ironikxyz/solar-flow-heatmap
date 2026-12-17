@@ -1,0 +1,35 @@
+{
+  "schema": 3,
+  "short_name": "Work",
+  "date": "typical",
+  "resolution_minutes": 60,
+  "generated_at": "2026-12-13T16:00:00+00:00",
+  "intensity": [0.05, 0.05, 0.05, 0.05, 0.05, 0.05, 0.1, 0.2, 0.35, 0.5, 0.6, 0.55, 0.3, 0.7, 0.85, 0.65, 0.4, 0.3, 0.2, 0.15, 0.1, 0.05, 0.05, 0.05],
+  "hotspots": [
+    {
+      "id": "standup",
+      "name": "Standup",
+      "start": "09:00",
+      "end": "09:30",
+      "note": "Five minutes, standing"
+    },
+    {
+      "id": "lunch-lull",
+      "name": "Lunch Lull",
+      "start": "12:00",
+      "end": "13:00",
+      "peak": "12:30",
+      "kind": "dip",
+      "note": "Eat away from the desk"
+    },
+    {
+      "id": "peak-focus",
+      "name": "Peak Focus",
+      "start": "13:00",
+      "end": "15:00",
+      "peak": "14:00",
+      "kind": "peak",
+      "note": "The afternoon block: one task, door shut"
+    }
+  ]
+}
